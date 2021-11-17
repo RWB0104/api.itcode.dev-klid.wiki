@@ -2,6 +2,9 @@
 
 이 문서는 도로명주소 업무 시스템 Backend를 설치하는 방법에 대한 내용을 기술함.
 
+<br />
+<br />
+
 
 
 
@@ -22,6 +25,9 @@ Jersey 3가 Servlet 5.0만을 지원하므로, 이를 지원하는 WAS가 반드
 RDBMS는 어느 것을 써도 크게 지장은 없겠으나, DBMS의 내장함수를 사용하므로 각 DBMS별로 SQL에 차이가 있을 수 있다.
 
 이 문서에서는 `MariaDB`를 기준으로 기술한다.
+
+<br />
+<br />
 
 
 
@@ -57,6 +63,8 @@ RDBMS는 어느 것을 써도 크게 지장은 없겠으나, DBMS의 내장함�
 | `GET_STATISTICS` | `FUNCTION` | 통계 호출 사용자 정의 함수 |
 
 DBMS에 따라서 `FUNCTION` 혹은 `PROCEDURE`가 될 수도 있다.
+
+<br />
 
 
 
@@ -287,6 +295,8 @@ END
 
 ORACLE이나 기타 DB의 경우 적절한 마이그레이션이 필요하다.
 
+<br />
+
 
 
 
@@ -299,6 +309,8 @@ ORACLE이나 기타 DB의 경우 적절한 마이그레이션이 필요하다.
 
 현재 설정은 `itcode.dev`와 `localhost`만 허용하도록 설정되어있으며, `itcode.dev`로 설정된 부분을 원하는 도메인으로 변경하면 된다.
 
+<br />
+
 
 
 
@@ -306,6 +318,8 @@ ORACLE이나 기타 DB의 경우 적절한 마이그레이션이 필요하다.
 ## 3. 소스 컴파일
 
 소스를 컴파일한다.
+
+<br />
 
 
 
@@ -367,6 +381,8 @@ WAR만 필요하다면 `gradle:war`를, WAR를 특정 경로에 압축 해제하
 
 `build.gradle`에서 `gradle:exploded` 작업을 커스터마이징할 수 있다.
 
+<br />
+
 
 
 
@@ -382,6 +398,8 @@ WAS는 반드시 Servlet 5.0을 지원해야한다. Tomcat의 경우 최소 Tomc
 톰캣이 설치된 경로에서 `webapps` 폴더의 하위에 WAR 또는 `gradle:exploded`로 생성된 폴더를 넣으면 된다.
 
 `database.properties`가 제대로 설정되지 않으면 기동 시 오류가 뜨므로, 아래의 작업을 수행하면 된다.
+
+<br />
 
 
 
@@ -435,6 +453,8 @@ password=test0000
 ```
 
 DB별 설정파일의 예시는 위와 같다.
+
+<br />
 
 
 

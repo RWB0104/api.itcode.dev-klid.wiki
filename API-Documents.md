@@ -27,7 +27,7 @@
 
 
 
-### 연별 리스트 API
+### 연도별 리스트 API
 
 연도별 업무 리스트를 반환한다.
 
@@ -86,7 +86,7 @@ GET https://api.itcode.dev/klid/api/list/ym/{:year}
 |    flag     | `boolean`  |       동작 결과        |
 |    title    |  `String`  |          제목          |
 |   message   |  `String`  |          내용          |
-|    body     | `Object[]` | 연별 리스트 JSON Array |
+|    body     | `Object[]` | 연도별 리스트 JSON Array |
 |     seq     |  `number`  |        일련번호        |
 |    type     |  `String`  |       업무 타입        |
 |   worker    |  `String`  |      업무 담당자       |
@@ -579,7 +579,7 @@ GET https://api.itcode.dev/klid/api/statistics/${:year}/${:week}
 
 `body` 배열 요소별 정의
 
-* `body[0]`: 연별 통계
+* `body[0]`: 연도별 통계
 * `body[1]`: 월별 통계
 * `body[2]`: 금주별 통계
 * `body[3]`: 전주별 통계
